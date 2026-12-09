@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.6 - 2026-12-09
+
+- 学术 overlay（`drawio-academic-skills`）升至 0.1.5：分离几何、科学与视觉证据校验与执行记录，避免几何证据缺失时跳过其他可执行检查或将过期证据误报为 `evidence_checked`；补充 Word / A4 单栏排版插图宽高比与外围纯白边距裁剪规范；
+- 数据图（`scientific-visualization`）升至 1.2.2：默认 SVG 导出改为文字轮廓（`svg.fonttype = "path"`）以保证跨机器显示一致，保留 PDF/PS TrueType 字体嵌入并支持显式选择可编辑 SVG；新增中英文字体辅助模块 `bilingual_fonts.py`，优先选择 Times New Roman 与宋体并校验实际字体族和字形覆盖；
+- 工程侧统一清单读取（`tools/project_config.py`）与确定性归档写入（`tools/archive_utils.py`），并新增不调用模型的离线路由结果评分器 `tools/score_routing.py` 及相关贡献说明与测试；
+- 升级开发依赖 `pytest` 至 `9.2.0`。
+
+### 兼容性与迁移
+
+- 保持既有 manifest/review JSON 版本、公共 finding 字段、CLI 退出码和审查历史语义；PNG/PDF 仍可使用仅供几何诊断的 SVG。
+- `scientific-visualization` 的默认 SVG 导出改为轮廓文本；如需在矢量编辑器中直接编辑 SVG 文字，请显式启用可编辑 SVG 导出模式并保留绘图源码。
+- 离线路由评分器仅核对提供的观测记录，不调用真实模型，也不作为模型路由或视觉质量实测证据；中英文字体选择仍需在目标渲染环境中核验视觉效果。
+- bundled `drawio` 维持固定上游 v2.7.0，`drawio-poster` 维持 0.1.0；本次发布不会自动同步本机已安装插件缓存。
+
 ## 0.3.5 - 2026-11-04
 
 - 学术 overlay 升至 0.1.4：增加可重放几何证据、审查记录、任务相关读图问题与分层交付报告；

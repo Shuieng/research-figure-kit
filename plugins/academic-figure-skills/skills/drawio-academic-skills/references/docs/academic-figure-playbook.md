@@ -117,6 +117,14 @@ Use this pattern when one figure must show both an operational loop or pipeline 
 - If cross-axis mappings become dense, split the process and progression into separate figures or panels rather than shrinking labels or adding crossing arrows.
 - Audit the closed loop from observation/input through action/output and back to feedback/update; audit the progression independently from lower to higher capability.
 
+### Word / A4 Single-Column Pagination Aspect Ratio
+
+When the primary delivery target is a single-column A4 Word/DOCX technical proposal, specification, or Chinese research report (`raster-publication`), layout geometry directly drives host-document pagination:
+
+- Prefer **landscape or near-square compositions (`H/W <= 0.85`)** so a figure embedded at full readable width (`13–14 cm`) occupies `8–12 cm` vertically and shares a page cleanly with preceding/following prose.
+- Avoid tall stacked portrait figures (`H/W > 1.15`) unless genuinely required by a full-page multi-lane diagram; when portrait orientation is unavoidable, keep rendered printed height `<= 55–58%` of A4 printable text height (`<= 14.5 cm`) or split into two compact sub-figures so Word/LibreOffice does not push the entire figure to the next page and leave a 40%–75% blank cliff on the preceding page.
+- Trim excess pure-white outer canvas borders before export so empty PNG margins do not inflate vertical height or trigger spurious page breaks.
+
 ### Reference-Image Redraw
 
 Use this pattern when a paper screenshot or existing figure must become editable.
