@@ -4,7 +4,7 @@ description: Create and audit truthful, accessible, publication-ready scientific
 license: MIT
 allowed-tools: Read Write Edit Bash Glob Grep
 metadata:
-  version: "1.2.1"
+  version: "1.2.2"
   skill-author: K-Dense Inc.
 ---
 

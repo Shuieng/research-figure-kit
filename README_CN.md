@@ -121,6 +121,6 @@ make package             # 生成确定性插件 ZIP
 
 项目和插件版本见 [pyproject.toml](pyproject.toml)，变更记录见 [CHANGELOG.md](CHANGELOG.md)。
 
-### 0.3.5 升级提示
+### 0.3.6 升级提示
 
-严格验收现在统一检查出版证据与审查快照完整性；旧记录若缺少必要上下文，需保留原件并为当前图重新审查。具体迁移边界见 [CHANGELOG](CHANGELOG.md)。`pytest -q` 统一执行插件、smoke、路由、工程结构、base 示例及两次独立打包一致性检查。
+`scientific-visualization`（1.2.2）现默认将 SVG 文字导出为路径轮廓以保证跨环境显示一致（保留 PDF/PS TrueType 嵌入及显式可编辑 SVG 选项），并新增中英文字体与字形覆盖检查；`drawio-academic-skills`（0.1.5）独立执行各层证据校验并补充 Word / A4 单栏插图宽高比规范；工程侧新增离线路由结果评分器。具体兼容性与限制见 [CHANGELOG](CHANGELOG.md)。
