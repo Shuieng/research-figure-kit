@@ -1,0 +1,21 @@
+{
+  "name": "academic-figure-skills",
+  "displayName": "Research Figure Kit",
+  "version": "0.3.6",
+  "description": "Create editable, verifiable research diagrams and scientific plots with offline-first Draw.io and Matplotlib/Seaborn/Plotly workflows.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Shuieng Yuan and contributors",
+    "url": "https://github.com/Shuieng/research-figure-kit"
+  },
+  "homepage": "https://github.com/Shuieng/research-figure-kit",
+  "repository": "https://github.com/Shuieng/research-figure-kit",
+  "skills": [
+    "./plugins/academic-figure-skills/skills"
+  ],
+  "suggestedPrompts": [
+    "Use drawio-academic-skills to turn this method description into an editable paper workflow and compare layout plans first.",
+    "Use scientific-visualization to inspect results.csv read-only and recommend a truthful chart with uncertainty encoding.",
+    "Edit this .drawio diagram to fix arrows and title spacing while preserving the scientific node and edge inventory."
+  ]
+}
