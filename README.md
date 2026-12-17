@@ -39,6 +39,16 @@ Research Figure Kit is an open-source Codex plugin that treats a figure as an ev
 
 ## Install
 
+### Antigravity
+
+Install directly from GitHub in one command:
+
+```bash
+agy plugin install https://github.com/Shuieng/research-figure-kit
+```
+
+### Codex
+
 ```bash
 git clone https://github.com/yss-off/research-figure-kit.git
 cd research-figure-kit

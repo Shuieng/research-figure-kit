@@ -35,6 +35,16 @@ Research Figure Kit 是一个面向 Codex 的开源科研配图插件工程。�
 
 ## 安装
 
+### Antigravity
+
+直接通过 GitHub 仓库地址一条命令安装：
+
+```bash
+agy plugin install https://github.com/Shuieng/research-figure-kit
+```
+
+### Codex
+
 克隆仓库并将其作为本地 Codex marketplace 添加：
 
 ```bash
